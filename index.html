@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>3D 模型预览</title>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+    <style>
+      body {
+        margin: 0;
+        padding: 2rem;
+        color: #24292f;
+        font-family: system-ui, sans-serif;
+      }
+
+      main {
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      model-viewer {
+        width: 100%;
+        height: min(75vh, 760px);
+        background: #f6f8fa;
+        border-radius: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>3D 模型预览</h1>
+      <model-viewer
+        src="./2.glb"
+        alt="3D 模型预览"
+        camera-controls
+        auto-rotate
+        shadow-intensity="1"
+      ></model-viewer>
+      <p>拖动模型可旋转，滚动鼠标滚轮可缩放。</p>
+    </main>
+  </body>
+</html>
